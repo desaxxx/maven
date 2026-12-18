@@ -1,0 +1,100 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.yoshi",
+    "module": "xconfig",
+    "version": "0.8.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "xconfig-0.8.0.jar",
+          "url": "xconfig-0.8.0.jar",
+          "size": 65032,
+          "sha512": "414430f81b0cbb40d957c397ce12a75ab94f83d62f986a23c0e03b61be5ce4ccea5a1ca909a65913c97ce0b6ae537aea9d484da4636b18ccd70b82ad741de9a1",
+          "sha256": "92032fb22c1849ae7a7432691b584c16e153b3390989574786542e7ba13dd056",
+          "sha1": "7cabae2d94dc8ea1c49f98315fa394869e9b9fc9",
+          "md5": "758532038683a5de329121a0c1247d25"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "xconfig-0.8.0.jar",
+          "url": "xconfig-0.8.0.jar",
+          "size": 65032,
+          "sha512": "414430f81b0cbb40d957c397ce12a75ab94f83d62f986a23c0e03b61be5ce4ccea5a1ca909a65913c97ce0b6ae537aea9d484da4636b18ccd70b82ad741de9a1",
+          "sha256": "92032fb22c1849ae7a7432691b584c16e153b3390989574786542e7ba13dd056",
+          "sha1": "7cabae2d94dc8ea1c49f98315fa394869e9b9fc9",
+          "md5": "758532038683a5de329121a0c1247d25"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "xconfig-0.8.0-sources.jar",
+          "url": "xconfig-0.8.0-sources.jar",
+          "size": 43718,
+          "sha512": "6d5577c6e4a148b096d294c6c24ba3af701415363157f0ea342d294a95550911e325279d69a2d4cbc556b193ff1378d3d70049e23f6888da1c915949d1a2f339",
+          "sha256": "80dfb32e9b0cf3a872e074d4ffb438757ad540eded966dfc5914b1830e8f8f0f",
+          "sha1": "4a818e6be0cbaf7af4bba94709da6c486b8f28c4",
+          "md5": "8d03134da3614dde83a2872a5d1e688e"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "xconfig-0.8.0-javadoc.jar",
+          "url": "xconfig-0.8.0-javadoc.jar",
+          "size": 204827,
+          "sha512": "19e1e979cac13d71243c26894bbfd20bfd709db6bceec06187751b14fbeec4853e19cb637c487354fb34992421b92933ce394e48e3a768523ed2e25ca6a25005",
+          "sha256": "b0e3ec499cd58ca94db5633334f15aff89a1d05f1d6f846757aa0f95fe0d0bfd",
+          "sha1": "050c0f99fb82444bead6f6cd788927b36043a14f",
+          "md5": "0e747fd4de5ff3bcf0b2bb94440225b4"
+        }
+      ]
+    }
+  ]
+}
